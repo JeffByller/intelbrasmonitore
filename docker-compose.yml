@@ -24,8 +24,8 @@ services:
     deploy:
       resources:
         limits:
-          cpus: '0.30'
-          memory: 256M
+          cpus: '0.60'
+          memory: 512M
     networks:
       - monitor_net
 
@@ -53,8 +53,8 @@ services:
     deploy:
       resources:
         limits:
-          cpus: '0.30'
-          memory: 192M
+          cpus: '0.60'
+          memory: 384M
     networks:
       - monitor_net
 
